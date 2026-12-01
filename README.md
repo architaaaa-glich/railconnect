@@ -128,25 +128,22 @@ tests/             pytest tests
 All screenshots are from my own running application (secrets are hidden).
 
 ### 1. Signup and login
-![Signup and login](screenshots/01_signup_login.png)
+![Signup and login](screenshots/signup_login.png)
 
-### 2. Failed login / unauthorized access
-![Failed login](screenshots/02_failed_login_unauthorized.png)
+### 2. Reset password
+![Forgot and reset password](screenshots/reset_pswrd.png)
 
-### 3. Forgot password and reset password
-![Forgot and reset password](screenshots/03_forgot_reset_password.png)
+### 3. Admin adding a train
+![Admin adds train](screenshots/admin_add_train.png)
 
-### 4. Admin adding a train
-![Admin adds train](screenshots/04_admin_add_train.png)
+### 4. Searching for a train and checking seats
+![Search train](screenshots/search_train.png)
 
-### 5. Searching for a train and checking seats
-![Search train](screenshots/05_search_train.png)
+### 5. Booking a ticket and receiving a PNR
+![Book ticket](screenshots/book_ticket_pnr.png)
 
-### 6. Booking a ticket and receiving a PNR
-![Book ticket](screenshots/06_book_ticket_pnr.png)
+### 6. Viewing and cancelling a booking
+![View and cancel booking](screenshots/view_cancel_booking.png)
 
-### 7. Viewing and cancelling a booking
-![View and cancel booking](screenshots/07_view_cancel_booking.png)
-
-### 8. Tests running successfully
-![Tests passing](screenshots/08_tests_passing.png)
+### 7. Tests running successfully
+![Tests passing](screenshots/tests_passing.png)
