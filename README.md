@@ -123,6 +123,35 @@ tests/             pytest tests
 | GET | `/bookings/{pnr}` | user | One of my bookings |
 | POST | `/bookings/{pnr}/cancel` | user | Cancel booking |
 
+## Sample data (fictional)
+
+Log in as admin, then add these through `/docs`:
+
+```json
+POST /admin/stations
+{ "code": "NDLS", "name": "New Delhi", "city": "Delhi" }
+{ "code": "CNB", "name": "Kanpur Central", "city": "Kanpur" }
+{ "code": "PRYJ", "name": "Prayagraj Junction", "city": "Prayagraj" }
+```
+
+```json
+POST /admin/trains
+{
+  "number": "90001",
+  "name": "RailConnect Express",
+  "stops": [
+    { "station_code": "NDLS", "departure_time": "06:00", "fare_from_origin": 0 },
+    { "station_code": "CNB", "arrival_time": "10:30", "departure_time": "10:35", "fare_from_origin": 450 },
+    { "station_code": "PRYJ", "arrival_time": "13:15", "fare_from_origin": 800 }
+  ]
+}
+```
+
+```json
+POST /admin/trains/1/schedules
+{ "journey_date": "2026-12-20", "total_seats": 5 }
+```
+
 ## Screenshots
 
 All screenshots are from my own running application (secrets are hidden).
